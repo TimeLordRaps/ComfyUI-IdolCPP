@@ -1,0 +1,15 @@
+[project]
+name = "idol-cpp-bridge"
+version = "0.1.0"
+description = "Use idol.cpp GGUF image-to-3D reconstruction and mesh extraction from ComfyUI."
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/TimeLordRaps/ComfyUI-IdolCPP"
+
+[tool.comfy]
+# Add PublisherId = "your-confirmed-registry-publisher-id" before the first publish.
+DisplayName = "Idol.cpp Bridge"
+requires-comfyui = ">=0.42.0"

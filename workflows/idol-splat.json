@@ -1,0 +1,11 @@
+{
+  "last_node_id": 3,
+  "last_link_id": 2,
+  "nodes": [
+    {"id":1,"type":"LoadImage","pos":[20,80],"size":[300,330],"flags":{},"order":0,"mode":0,"inputs":[],"outputs":[{"name":"IMAGE","type":"IMAGE","links":[1]},{"name":"MASK","type":"MASK","links":null}],"properties":{"Node name for S&R":"LoadImage"},"widgets_values":["","image"]},
+    {"id":2,"type":"IdolCppReconstruct","pos":[365,80],"size":[300,245],"flags":{},"order":1,"mode":0,"inputs":[{"name":"image","type":"IMAGE","link":1}],"outputs":[{"name":"splat","type":"FILE_3D_PLY","links":[2]},{"name":"reconstruction_id","type":"STRING","links":null}],"properties":{"Node name for S&R":"IdolCppReconstruct"},"widgets_values":["real",42,"fixed",50,262144]},
+    {"id":3,"type":"SaveGaussianSplat","pos":[713,80],"size":[500,470],"flags":{},"order":2,"mode":0,"inputs":[{"name":"model_3d","type":"FILE_3D_SPLAT_ANY,FILE_3D_PLY,FILE_3D_SPLAT,FILE_3D_SPZ,FILE_3D_KSPLAT","link":2}],"outputs":[{"name":"model_3d","type":"FILE_3D_SPLAT_ANY","links":null},{"name":"model_3d_info","type":"LOAD_3D_MODEL_INFO","links":null},{"name":"camera_info","type":"LOAD_3D_CAMERA","links":null},{"name":"width","type":"INT","links":null},{"name":"height","type":"INT","links":null}],"properties":{"Node name for S&R":"SaveGaussianSplat"},"widgets_values":["3d/IdolCpp",{},1024,1024]}
+  ],
+  "links":[[1,1,0,2,0,"IMAGE"],[2,2,0,3,0,"FILE_3D_PLY"]],
+  "groups":[],"config":{},"extra":{},"version":0.4
+}
