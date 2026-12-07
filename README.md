@@ -28,3 +28,5 @@ Manual installs have no registration requirement. For a searchable release in cu
 [Registry metadata](https://docs.comfy.org/registry/specifications) · [Publish a custom node](https://docs.comfy.org/registry/publishing)
 
 Tests use a loopback mock for idol.cpp and real ComfyUI File3D types. They do not qualify reconstruction quality or shared-GPU memory use. License: Apache-2.0; runtime and model assets retain their own terms.
+
+[![Sponsor TimeLordRaps](https://img.shields.io/badge/Sponsor-TimeLordRaps-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/TimeLordRaps)
